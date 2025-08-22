@@ -52,7 +52,7 @@
         >
           <div class="flex flex-shrink-0 items-center">
             <NuxtLink to="/">
-              <h1 class="text-teal-600 text-2xl font-bold">好習慣</h1>
+              <h1 class="text-teal-600 text-2xl font-bold"> Project 50 </h1>
             </NuxtLink>
           </div>
 
@@ -148,20 +148,20 @@ const authStore = useAuthStore();
 // 選單項目
 const menu = [
   {
-    text: "Home",
+    text: "首頁",
     to: "/",
   },
   {
-    text: "About",
-    to: "/about",
+    text: "打卡",
+    to: "/habits",
   },
   {
-    text: "Reflections",
-    to: "/reflections",
+    text: "紀錄",
+    to: "/records",
   },
   {
-    text: "Contact",
-    to: "/contact",
+    text: "設定",
+    to: "/settings",
   },
 ];
 

@@ -17,7 +17,7 @@ export default defineNuxtPlugin(() => {
     // 如果用戶已經登錄，並且訪問的是僅限訪客的路由，則重定向到首頁
     if (authStore.user) {
       if (GUEST_ONLY_ROUTES.includes(path)) {
-        router.push('/')
+        router.push('/habits')
       }
     }
 

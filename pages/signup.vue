@@ -40,10 +40,10 @@
 </template>
 
 <script setup>
+import { ref } from "vue";
 import { useAuthStore } from "@/stores/auth";
-definePageMeta({
-  middleware: ["guest"],
-});
+
+definePageMeta({ layout: "auth", middleware: ["guest"] });
 
 const email = ref("");
 const password = ref("");

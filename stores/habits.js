@@ -31,7 +31,6 @@ export const useHabitStore = defineStore("habitStore", () => {
   // fetching all habits
   async function fetchHabits() {
     const { $db, $auth } = useNuxtApp();
-
     try {
       const habitsQuery = query(
         collection($db, "habits"),
@@ -51,11 +50,13 @@ export const useHabitStore = defineStore("habitStore", () => {
   }
 
   // adding new habits
-  async function addHabit(name) {
+  async function addHabit({ name, icon = "", description = "" }) {
     const { $db, $auth } = useNuxtApp();
 
     const habit = {
       name,
+      icon,
+      description,
       completions: [],
       streak: 0,
       userId: $auth.currentUser.uid, // 確保習慣與當前用戶相關聯

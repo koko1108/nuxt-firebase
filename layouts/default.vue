@@ -3,9 +3,11 @@
     <div class="wrapper">
       <slot />
     </div>
+    <AppFooter />
 </template>
 
 <script setup>
 </script>
 
-<style scoped></style>
+<style scoped>
+</style>

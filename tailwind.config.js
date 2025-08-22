@@ -21,4 +21,8 @@ export default {
     },
   },
   plugins: [],
+  safelist: [
+    'bg-violet-100', 'bg-green-100', 'bg-orange-100',
+    'shadow-violet-300', 'shadow-green-300', 'shadow-orange-300'
+  ]
 };
